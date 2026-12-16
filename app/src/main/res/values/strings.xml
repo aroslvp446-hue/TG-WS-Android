@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TG WS Proxy</string>
+    <string name="subtitle">Local MTProto proxy for Telegram</string>
+
+    <string name="status_stopped">Stopped</string>
+    <string name="status_starting">Starting…</string>
+    <string name="status_listening">Running · listening on 127.0.0.1:%1$d</string>
+    <string name="status_error">Error — see logs below</string>
+
+    <string name="port">Port</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="open_telegram">Open in Telegram</string>
+    <string name="copy_link">Copy link</string>
+    <string name="logs_label">Logs</string>
+    <string name="logs_empty">Start the proxy to see logs.</string>
+    <string name="footer">Local MTProto proxy. Tap “Open in Telegram”, then connect the suggested proxy.</string>
+
+    <string name="notif_channel">Proxy service</string>
+    <string name="notif_channel_desc">Keeps the local MTProto proxy running.</string>
+    <string name="notif_starting">Starting proxy…</string>
+    <string name="notif_stopping">Stopping proxy…</string>
+    <string name="notif_running">Listening on 127.0.0.1:%1$d</string>
+    <string name="notif_error">Proxy failed to start — open the app</string>
+
+    <string name="telegram_not_found">Telegram is not installed</string>
+    <string name="link_copied">Link copied</string>
+    <string name="invalid_port">Enter a valid port (1–65535)</string>
+</resources>

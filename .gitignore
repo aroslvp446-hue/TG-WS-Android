@@ -1,6 +1,28 @@
-.gradle
+.gradle/
+.kotlin/
+build/
 **/build/
 !**/src/**/build/
+local.properties
+captures/
+.cxx/
+__pycache__/
+*.pyc
+.idea/
+*.iml
+.DS_Store
+
+# Signing & release artifacts
+*.jks
+*.keystore
+*.apk
+*.aab
+release/
+releases/
+
+# Python virtualenvs
+.venv/
+venv/
 
 # Ignore Gradle GUI config
 gradle-app.setting
@@ -8,7 +30,7 @@ gradle-app.setting
 # Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
 !gradle-wrapper.jar
 
-# Avoid ignore Gradle wrapper properties
+# Avoid ignoring Gradle wrapper properties
 !gradle-wrapper.properties
 
 # Cache of project

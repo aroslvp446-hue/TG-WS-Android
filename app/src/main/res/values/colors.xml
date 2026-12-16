@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#2AABEE</color>
+    <color name="on_brand">#FFFFFF</color>
+    <color name="brand_container">#12384D</color>
+    <color name="on_brand_container">#CDE9F8</color>
+
+    <color name="bg">#0B141B</color>
+    <color name="surface">#141F28</color>
+    <color name="surface_variant">#1B2833</color>
+    <color name="on_surface">#E7F0F6</color>
+    <color name="on_surface_variant">#8FA3B2</color>
+    <color name="outline">#263442</color>
+
+    <color name="success">#3DDC84</color>
+    <color name="warning">#F2B84B</color>
+    <color name="error">#FF6B6B</color>
+
+    <color name="log_bg">#0A1218</color>
+    <color name="log_text">#A9BAC6</color>
+</resources>

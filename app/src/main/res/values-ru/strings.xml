@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TG WS Proxy</string>
+    <string name="subtitle">Локальный MTProto-прокси для Telegram</string>
+
+    <string name="status_stopped">Остановлен</string>
+    <string name="status_starting">Запуск…</string>
+    <string name="status_listening">Работает · слушает 127.0.0.1:%1$d</string>
+    <string name="status_error">Ошибка — смотрите логи ниже</string>
+
+    <string name="port">Порт</string>
+    <string name="start">Старт</string>
+    <string name="stop">Стоп</string>
+    <string name="open_telegram">Открыть в Telegram</string>
+    <string name="copy_link">Копировать ссылку</string>
+    <string name="logs_label">Логи</string>
+    <string name="logs_empty">Запустите прокси, чтобы увидеть логи.</string>
+    <string name="footer">Локальный MTProto-прокси. Нажмите «Открыть в Telegram» и подключите предложенный прокси.</string>
+
+    <string name="notif_channel">Сервис прокси</string>
+    <string name="notif_channel_desc">Поддерживает работу локального MTProto-прокси.</string>
+    <string name="notif_starting">Запуск прокси…</string>
+    <string name="notif_stopping">Остановка прокси…</string>
+    <string name="notif_running">Слушает 127.0.0.1:%1$d</string>
+    <string name="notif_error">Прокси не запустился — откройте приложение</string>
+
+    <string name="telegram_not_found">Telegram не установлен</string>
+    <string name="link_copied">Ссылка скопирована</string>
+    <string name="invalid_port">Введите корректный порт (1–65535)</string>
+</resources>

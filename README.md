@@ -7,6 +7,10 @@ MTProto-прокси для Telegram, который работает через
 [Chaquopy](https://chaquo.com/chaquopy/), а нативный интерфейс написан на Kotlin
 (Material 3).
 
+## Скачать
+
+Готовый APK: [Releases](https://github.com/aroslvp446-hue/TG-WS-Android/releases).
+
 ## Возможности
 
 - Локальный MTProto-прокси на `127.0.0.1` с настраиваемым портом.
@@ -21,24 +25,50 @@ MTProto-прокси для Telegram, который работает через
 
 - Android 8.0 (API 26) и выше.
 - Архитектура `arm64-v8a`.
-- Для сборки: JDK 17, Android SDK (platform 35, build-tools 35.0.0), Python 3.14
+- Для сборки: JDK 17, Android SDK (platform 35), Python 3.14 с `pip` и `venv`
   в `PATH` (Chaquopy использует его при сборке).
 
 ## Сборка
 
-```bash
-export JAVA_HOME="$PREFIX/lib/jvm/java-17-openjdk"
-export ANDROID_HOME="$HOME/android-sdk"
+Проект можно собирать на Linux, macOS, Windows и в Termux.
 
-gradle :app:assembleDebug \
-  -Pandroid.aapt2FromMavenOverride="$PREFIX/bin/aapt2"
+### Android Studio
+
+Откройте корневую папку проекта и запустите сборку (`Build > Make Project`).
+Файл `local.properties` с путём к SDK создастся автоматически.
+
+### Командная строка
+
+```bash
+./gradlew :app:assembleDebug
 ```
 
 Готовый APK: `app/build/outputs/apk/debug/app-debug.apk`.
 
-> В Termux для сборки нужен `aapt2` из Android SDK: на `aarch64` системный
-> `aapt2` из Maven-репозитория не запускается, поэтому путь к рабочему
-> бинарнику передаётся через `android.aapt2FromMavenOverride`.
+Опции сборки (пропускаются через `-P`):
+
+- `buildPython` — путь или имя интерпретатора Python. По умолчанию `python3`
+  (Windows — `python`), можно задать через переменную окружения `BUILD_PYTHON`.
+- `pythonVersion` — версия Python в Chaquopy. По умолчанию `3.14`; должна
+  совпадать с версией `buildPython`.
+
+```bash
+./gradlew :app:assembleDebug \
+  -PbuildPython=/opt/homebrew/bin/python3.14 \
+  -PpythonVersion=3.14
+```
+
+### Termux
+
+В Termux системный `aapt2` из Maven на `aarch64` не запускается, поэтому нужно
+один раз указать путь к `aapt2` из Android SDK:
+
+```bash
+echo "android.aapt2FromMavenOverride=$PREFIX/bin/aapt2" >> ~/.gradle/gradle.properties
+```
+
+После этого сборка запускается так же: `./gradlew :app:assembleDebug`.
+Путь к Android SDK задаётся в `local.properties` (`sdk.dir=...`).
 
 ## Установка и использование
 

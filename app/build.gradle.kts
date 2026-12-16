@@ -4,6 +4,11 @@ plugins {
     id("com.chaquo.python")
 }
 
+val pythonVersion: String = (findProperty("pythonVersion") as String?) ?: "3.14"
+val pythonInterpreter: String = (findProperty("buildPython") as String?)
+    ?: System.getenv("BUILD_PYTHON")
+    ?: if (System.getProperty("os.name").lowercase().contains("windows")) "python" else "python3"
+
 android {
     namespace = "com.flowseal.tgwsproxy"
     compileSdk = 35
@@ -57,8 +62,8 @@ android {
 
 chaquopy {
     defaultConfig {
-        version = "3.14"
-        buildPython("/data/data/com.termux/files/usr/bin/python3.14")
+        version = pythonVersion
+        buildPython(pythonInterpreter)
 
         pip {
             install("certifi")
